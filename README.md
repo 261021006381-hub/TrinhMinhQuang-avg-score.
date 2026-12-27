@@ -27,9 +27,9 @@ Chức năng các hàm:
 ## 3. Thành viên và phân công
 
 - Thành viên 1: Trinh Minh Quang
- +Hàm nhập điểm
- +Hàm tính trung bình
- +Hàm xếp loại và hàm chính
+-Hàm nhập điểm
+-Hàm tính trung bình
+-Hàm xếp loại và hàm chính
 
 ## 4. Cách chạy chương trình
 
