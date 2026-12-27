@@ -1,35 +1,29 @@
-# DỰ ÁN TÍNH ĐIỂM TRUNG BÌNH SINH VIÊN
+# Chương trình tính điểm trung bình
 
 ## 1. Mô tả bài toán
 
-Chương trình hỗ trợ sinh viên tính điểm
-trung bình của các môn học.
+Chương trình giúp người dùng tính điểm trung bình
+của các môn học.
 
-- Input: Số lượng môn học, tên môn và
-điểm số của từng môn.
-- Output: Điểm trung bình và kết quả
-xếp loại học lực.
+Input:
+- Tên môn học.
+- Điểm số của từng môn.
+
+Output:
+- Điểm trung bình của các môn học.
 
 ## 2. Sơ đồ gọi hàm
 
 main()
 ├── nhap_diem()
-├── tinh_trung_binh()
-└── xep_loai()
+└── tinh_trung_binh()
 
-Chức năng các hàm:
+## 3. Chức năng các hàm
 
-- main(): Điều khiển chương trình.
-- nhap_diem(): Nhập thông tin các môn học.
+- main(): Chạy chương trình.
+- nhap_diem(): Nhập điểm các môn học.
 - tinh_trung_binh(): Tính điểm trung bình.
-- xep_loai(): Xác định học lực.
 
-## 3. Thành viên và phân công
-
-- Thành viên Trinh Minh Quang: Hàm nhập điểm.
-- Thành viên Trinh Minh Quang: Hàm tính trung bình.
-- Thành viên Trinh Minh Quang: Hàm xếp loại và hàm chính.
-
-## 4. Cách chạy chương trình
+## 4. Cách chạy
 
 python du_an.py
